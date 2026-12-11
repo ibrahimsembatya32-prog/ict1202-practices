@@ -1,2 +1,2 @@
-# ict1202-practices
+# ict1202-practice
 Programming Fundamentals 
